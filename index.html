@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #ff9dd4, #8ec5ff);
+            color: #333;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+            color: white;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #ffe5f8;
+            text-shadow: 0px 0px 5px white;
+        }
+
+        .section {
+            padding: 60px 20px;
+            background: rgba(255, 255, 255, 0.75);
+            margin: 20px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #e60073;
+            text-align: center;
+            font-size: 26px;
+        }
+
+        #home {
+            text-align: center;
+        }
+
+        #home img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+            object-fit: cover;
+        }
+
+        #home h3 {
+            margin-top: 15px;
+            font-size: 22px;
+            color: #333;
+        }
+
+        #tentang img {
+            display: block;
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            border: 5px solid white;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+        }
+
+        #tentang p {
+            text-align: center;
+            line-height: 1.6;
+            font-size: 18px;
+        }
+
+        .project-box {
+            margin: 15px auto;
+            padding: 20px;
+            max-width: 600px;
+            background: white;
+            border-left: 6px solid #ff6fba;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        #kontak p {
+            font-size: 18px;
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        #kontak a {
+            color: #0066cc;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        #kontak a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Portofolio Saya</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#tentang">Tentang Saya</a>
+            <a href="#proyek">Proyek</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <section id="home" class="section">
+        <img src="poto/poto2.jpg" alt="Foto Profil">
+        <h3>Halo, Saya Resti!</h3>
+        <p>Selamat datang di portofolio sederhana saya ✨</p>
+    </section>
+
+    <section id="tentang" class="section">
+        <img src="poto/poto resti.jpg" alt="">
+        <h2>Tentang Saya</h2>
+        <p>
+            Saya adalah siswi SMK yang suka belajar hal-hal baru, terutama dalam desain, teknologi,
+            dan pembuatan proyek kreatif. Web ini saya buat untuk tugas portofolio sederhana. Aku suka alam karena di sana semuanya terasa jujur. Tidak ada yang menuntut aku harus kuat setiap hari. Kadang aku kalah, kadang usahaku berantakan, dan kadang apa yang aku coba edit atau perbaiki selalu terasa kurang. Tapi setiap kali aku lihat langit, jalan kecil, atau denger suara angin, aku ingat kalau tumbuh itu memang semestinya pelan. Alam selalu ngasih tahu kalau gak apa-apa untuk salah, gak apa-apa capek, dan gak apa-apa mulai lagi. Selama aku masih punya langkah buat maju, sekecil apa pun itu, berarti aku masih hidup dan masih belajar.
+        </p>
+    </section>
+
+    <section id="proyek" class="section">
+        <h2>Proyek Saya</h2>
+
+        <div class="project-box">
+            <h3>✔ Aplikasi Perhitungan</h3>
+            <p>Membuat aplikasi sederhana menggunakan Python dan Tkinter.</p>
+        </div>
+
+        <div class="project-box">
+            <h3>✔ Desain Poster</h3>
+            <p>Membuat desain poster bertema pendidikan menggunakan Canva.</p>
+        </div>
+
+        <div class="project-box">
+            <h3>✔ Website Portofolio</h3>
+            <p>Website ini saya buat sendiri menggunakan HTML + CSS.</p>
+        </div>
+    </section>
+
+    <section id="kontak" class="section">
+        <h2>Kontak</h2>
+        <p>Email: <a href="mailto:resti@gmail.com">resti@gmail.com</a></p>
+        <p>Instagram: <a href="https://instagram.com/" target="_blank">@usernamekamu</a></p>
+    </section>
+
+</body>
+</html>
